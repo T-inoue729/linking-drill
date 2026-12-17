@@ -1,5 +1,5 @@
-:root{--bg:#f7f5ef;--fg:#1d2433;--card:#fff;--line:#d9d4c7;--ac:#8a2c2c;--ok:#1f7a4d;--ng:#b3261e}
-@media(prefers-color-scheme:dark){:root{--bg:#171a20;--fg:#ece8dd;--card:#232832;--line:#3a4150;--ac:#e08a8a;--ok:#5fcf9a;--ng:#ff8a80}}
+:root{--bg:#f7f5ef;--fg:#1d2433;--card:#fff;--line:#d9d4c7;--ac:#1f7a6d;--ok:#1f7a4d;--ng:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#171a20;--fg:#ece8dd;--card:#232832;--line:#3a4150;--ac:#5fc4b3;--ok:#5fcf9a;--ng:#ff8a80}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 "Hiragino Mincho ProN","Yu Mincho",serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
 #app{max-width:560px;margin:0 auto;padding:16px}
 h1{font-size:1.5rem;margin:.6em 0}h1 small{display:block;font-size:.8rem;color:var(--ac);font-weight:400;font-family:sans-serif}h2{font-size:1rem;margin-top:1.4em}
@@ -20,3 +20,5 @@ details{margin:.4em 0;font:.85rem/1.6 sans-serif}details summary{cursor:pointer;
 .bk{font:inherit;border:0;border-bottom:2px solid var(--ac);background:transparent;color:inherit;text-align:center;min-width:3em;border-radius:0;padding:0 2px}.bk.ok{color:var(--ok);border-color:var(--ok)}.bk.ng{color:var(--ng);border-color:var(--ng)}
 .cd a,.set a{color:var(--ac)}
 .bk2{color:var(--ac)}
+
+.tts{display:block;margin-top:.6em;font-size:.8rem;opacity:.85}
